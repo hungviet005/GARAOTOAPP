@@ -54,6 +54,7 @@
             this.dataGridViewNguoiDung.Size = new System.Drawing.Size(620, 420);
             this.dataGridViewNguoiDung.TabIndex = 0;
             this.dataGridViewNguoiDung.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewNguoiDung_CellClick);
+            this.dataGridViewNguoiDung.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewNguoiDung_CellContentClick);
             // 
             // txtHoTen
             // 
@@ -110,7 +111,7 @@
             "Khách hàng"});
             this.comboVaiTro.Location = new System.Drawing.Point(660, 315);
             this.comboVaiTro.Name = "comboVaiTro";
-            this.comboVaiTro.Size = new System.Drawing.Size(200, 28);
+            this.comboVaiTro.Size = new System.Drawing.Size(200, 24);
             this.comboVaiTro.TabIndex = 6;
             this.comboVaiTro.SelectedIndexChanged += new System.EventHandler(this.comboVaiTro_SelectedIndexChanged);
             // 
@@ -149,7 +150,7 @@
             this.txtSearch.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F);
             this.txtSearch.Location = new System.Drawing.Point(12, 16);
             this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(450, 28);
+            this.txtSearch.Size = new System.Drawing.Size(450, 24);
             this.txtSearch.TabIndex = 100;
             // 
             // btnTimKiem

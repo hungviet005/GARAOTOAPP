@@ -9,7 +9,7 @@ namespace GaraOtoApp
     public partial class FormQuanLyNguoiDung : Form
     {
         string connectionString =
-            @"Data Source=DESKTOP-GU6T7OF\SQLEXPRESS;Initial Catalog=GaraOto;Integrated Security=True;Trust Server Certificate=True";
+            @"Data Source=WINDOWS-PC\SQLEXPRESS;Initial Catalog=GaraOto;Integrated Security=True;Trust Server Certificate=True";
 
         int selectedId = -1;
 
@@ -367,6 +367,11 @@ namespace GaraOtoApp
         }
 
         private void comboVaiTro_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dataGridViewNguoiDung_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
         }

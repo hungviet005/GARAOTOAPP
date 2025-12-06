@@ -228,6 +228,9 @@
     <EmbeddedResource Include="FormHoaDon.resx">
       <DependentUpon>FormHoaDon.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FormKho.resx">
+      <DependentUpon>FormKho.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormLichHen.resx">
       <DependentUpon>FormLichHen.cs</DependentUpon>
     </EmbeddedResource>

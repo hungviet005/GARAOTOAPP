@@ -7,7 +7,7 @@ namespace GaraOtoApp
     public partial class FormRegister : Form
     {
         string connectionString =
-            @"Data Source=DESKTOP-GU6T7OF\SQLEXPRESS;Initial Catalog=GaraOto;Integrated Security=True;Trust Server Certificate=True";
+            @"Data Source=WINDOWS-PC\SQLEXPRESS;Initial Catalog=GaraOto;Integrated Security=True;Trust Server Certificate=True";
 
         public FormRegister()
         {
